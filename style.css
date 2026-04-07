@@ -1,0 +1,25 @@
+td, th, tr{
+    border: solid black 2px;
+    padding: 2px;
+    text-align: center;
+    font-size: 20px;
+}
+
+table{
+    border: black solid 3px;
+    margin-top: 5px;
+}
+
+.tabulka{
+    display: flex;
+    justify-content: center;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    height: 100vh;            
+    flex-direction: column;   
+}
